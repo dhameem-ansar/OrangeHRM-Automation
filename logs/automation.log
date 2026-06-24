@@ -1,0 +1,113 @@
+2026-06-24 15:04:42 [main] INFO  com.orangehrm.utils.DriverManager - Initializing browser: chrome
+2026-06-24 15:04:44 [main] INFO  i.g.bonigarcia.wdm.WebDriverManager - Using chromedriver 149.0.7827.155 (resolved driver for Chrome 149)
+2026-06-24 15:04:44 [main] INFO  i.g.bonigarcia.wdm.online.Downloader - Downloading https://storage.googleapis.com/chrome-for-testing-public/149.0.7827.155/win64/chromedriver-win64.zip
+2026-06-24 15:04:50 [main] INFO  i.g.bonigarcia.wdm.online.Downloader - Extracting driver from compressed file chromedriver-win64.zip
+2026-06-24 15:04:51 [main] INFO  i.g.bonigarcia.wdm.WebDriverManager - Exporting webdriver.chrome.driver as C:\Users\Admin\.cache\selenium\chromedriver\win64\149.0.7827.155\chromedriver.exe
+2026-06-24 15:04:53 [main] INFO  com.orangehrm.utils.DriverManager - Browser launched successfully.
+2026-06-24 15:04:59 [main] INFO  com.orangehrm.pages.LoginPage - Entering username: 
+2026-06-24 15:04:59 [main] INFO  com.orangehrm.pages.LoginPage - Entering password
+2026-06-24 15:05:30 [main] INFO  com.orangehrm.utils.ScreenshotUtils - Screenshot saved: D:\Automation\orangehrm-automation\reports\screenshots\testEmptyUsernameShowsError_20260624_150530.png
+2026-06-24 15:05:31 [main] INFO  com.orangehrm.utils.DriverManager - Browser closed.
+2026-06-24 15:05:31 [main] INFO  com.orangehrm.utils.DriverManager - Initializing browser: chrome
+2026-06-24 15:05:31 [main] INFO  i.g.bonigarcia.wdm.WebDriverManager - Using chromedriver 149.0.7827.155 (resolved driver for Chrome 149)
+2026-06-24 15:05:31 [main] INFO  i.g.bonigarcia.wdm.WebDriverManager - Exporting webdriver.chrome.driver as C:\Users\Admin\.cache\selenium\chromedriver\win64\149.0.7827.155\chromedriver.exe
+2026-06-24 15:05:32 [main] INFO  com.orangehrm.utils.DriverManager - Browser launched successfully.
+2026-06-24 15:05:36 [main] INFO  com.orangehrm.pages.LoginPage - Entering username: invalid_user
+2026-06-24 15:05:37 [main] INFO  com.orangehrm.pages.LoginPage - Entering password
+2026-06-24 15:05:40 [main] INFO  com.orangehrm.utils.DriverManager - Browser closed.
+2026-06-24 15:05:40 [main] INFO  com.orangehrm.utils.DriverManager - Initializing browser: chrome
+2026-06-24 15:05:40 [main] INFO  i.g.bonigarcia.wdm.WebDriverManager - Using chromedriver 149.0.7827.155 (resolved driver for Chrome 149)
+2026-06-24 15:05:40 [main] INFO  i.g.bonigarcia.wdm.WebDriverManager - Exporting webdriver.chrome.driver as C:\Users\Admin\.cache\selenium\chromedriver\win64\149.0.7827.155\chromedriver.exe
+2026-06-24 15:05:41 [main] INFO  com.orangehrm.utils.DriverManager - Browser launched successfully.
+2026-06-24 15:05:46 [main] INFO  com.orangehrm.utils.ScreenshotUtils - Screenshot saved: D:\Automation\orangehrm-automation\reports\screenshots\testLoginPageLogoIsDisplayed_20260624_150546.png
+2026-06-24 15:05:47 [main] INFO  com.orangehrm.utils.DriverManager - Browser closed.
+2026-06-24 15:05:47 [main] INFO  com.orangehrm.utils.DriverManager - Initializing browser: chrome
+2026-06-24 15:05:47 [main] INFO  i.g.bonigarcia.wdm.WebDriverManager - Using chromedriver 149.0.7827.155 (resolved driver for Chrome 149)
+2026-06-24 15:05:47 [main] INFO  i.g.bonigarcia.wdm.WebDriverManager - Exporting webdriver.chrome.driver as C:\Users\Admin\.cache\selenium\chromedriver\win64\149.0.7827.155\chromedriver.exe
+2026-06-24 15:05:48 [main] INFO  com.orangehrm.utils.DriverManager - Browser launched successfully.
+2026-06-24 15:05:55 [main] INFO  com.orangehrm.pages.LoginPage - Entering username: Admin
+2026-06-24 15:05:56 [main] INFO  com.orangehrm.pages.LoginPage - Entering password
+2026-06-24 15:05:56 [main] INFO  com.orangehrm.pages.LoginPage - Clicking login button
+2026-06-24 15:05:56 [main] INFO  com.orangehrm.pages.DashboardPage - Logging out
+2026-06-24 15:06:07 [main] INFO  com.orangehrm.utils.DriverManager - Browser closed.
+2026-06-24 15:06:07 [main] INFO  com.orangehrm.utils.DriverManager - Initializing browser: chrome
+2026-06-24 15:06:07 [main] INFO  i.g.bonigarcia.wdm.WebDriverManager - Using chromedriver 149.0.7827.155 (resolved driver for Chrome 149)
+2026-06-24 15:06:07 [main] INFO  i.g.bonigarcia.wdm.WebDriverManager - Exporting webdriver.chrome.driver as C:\Users\Admin\.cache\selenium\chromedriver\win64\149.0.7827.155\chromedriver.exe
+2026-06-24 15:06:08 [main] INFO  com.orangehrm.utils.DriverManager - Browser launched successfully.
+2026-06-24 15:06:17 [main] INFO  com.orangehrm.pages.LoginPage - Entering username: Admin
+2026-06-24 15:06:19 [main] INFO  com.orangehrm.pages.LoginPage - Entering password
+2026-06-24 15:06:19 [main] INFO  com.orangehrm.pages.LoginPage - Clicking login button
+2026-06-24 15:06:28 [main] INFO  com.orangehrm.utils.DriverManager - Browser closed.
+2026-06-24 15:11:56 [main] INFO  com.orangehrm.utils.DriverManager - Initializing browser: chrome
+2026-06-24 15:11:56 [main] INFO  i.g.bonigarcia.wdm.WebDriverManager - Using chromedriver 149.0.7827.155 (resolved driver for Chrome 149)
+2026-06-24 15:11:56 [main] INFO  i.g.bonigarcia.wdm.WebDriverManager - Exporting webdriver.chrome.driver as C:\Users\Admin\.cache\selenium\chromedriver\win64\149.0.7827.155\chromedriver.exe
+2026-06-24 15:11:58 [main] INFO  com.orangehrm.utils.DriverManager - Browser launched successfully.
+2026-06-24 15:12:05 [main] INFO  com.orangehrm.pages.LoginPage - Entering username: 
+2026-06-24 15:12:05 [main] INFO  com.orangehrm.pages.LoginPage - Entering password
+2026-06-24 15:12:06 [main] INFO  com.orangehrm.utils.DriverManager - Browser closed.
+2026-06-24 15:12:06 [main] INFO  com.orangehrm.utils.DriverManager - Initializing browser: chrome
+2026-06-24 15:12:06 [main] INFO  i.g.bonigarcia.wdm.WebDriverManager - Using chromedriver 149.0.7827.155 (resolved driver for Chrome 149)
+2026-06-24 15:12:06 [main] INFO  i.g.bonigarcia.wdm.WebDriverManager - Exporting webdriver.chrome.driver as C:\Users\Admin\.cache\selenium\chromedriver\win64\149.0.7827.155\chromedriver.exe
+2026-06-24 15:12:07 [main] INFO  com.orangehrm.utils.DriverManager - Browser launched successfully.
+2026-06-24 15:12:12 [main] INFO  com.orangehrm.pages.LoginPage - Entering username: invalid_user
+2026-06-24 15:12:12 [main] INFO  com.orangehrm.pages.LoginPage - Entering password
+2026-06-24 15:12:14 [main] INFO  com.orangehrm.utils.DriverManager - Browser closed.
+2026-06-24 15:12:14 [main] INFO  com.orangehrm.utils.DriverManager - Initializing browser: chrome
+2026-06-24 15:12:14 [main] INFO  i.g.bonigarcia.wdm.WebDriverManager - Using chromedriver 149.0.7827.155 (resolved driver for Chrome 149)
+2026-06-24 15:12:14 [main] INFO  i.g.bonigarcia.wdm.WebDriverManager - Exporting webdriver.chrome.driver as C:\Users\Admin\.cache\selenium\chromedriver\win64\149.0.7827.155\chromedriver.exe
+2026-06-24 15:12:16 [main] INFO  com.orangehrm.utils.DriverManager - Browser launched successfully.
+2026-06-24 15:12:28 [main] INFO  com.orangehrm.utils.ScreenshotUtils - Screenshot saved: D:\Automation\orangehrm-automation\reports\screenshots\testLoginPageLogoIsDisplayed_20260624_151228.png
+2026-06-24 15:12:28 [main] INFO  com.orangehrm.utils.DriverManager - Browser closed.
+2026-06-24 15:12:28 [main] INFO  com.orangehrm.utils.DriverManager - Initializing browser: chrome
+2026-06-24 15:12:28 [main] INFO  i.g.bonigarcia.wdm.WebDriverManager - Using chromedriver 149.0.7827.155 (resolved driver for Chrome 149)
+2026-06-24 15:12:28 [main] INFO  i.g.bonigarcia.wdm.WebDriverManager - Exporting webdriver.chrome.driver as C:\Users\Admin\.cache\selenium\chromedriver\win64\149.0.7827.155\chromedriver.exe
+2026-06-24 15:12:29 [main] INFO  com.orangehrm.utils.DriverManager - Browser launched successfully.
+2026-06-24 15:12:30 [main] INFO  com.orangehrm.pages.LoginPage - Entering username: Admin
+2026-06-24 15:12:34 [main] INFO  com.orangehrm.pages.LoginPage - Entering password
+2026-06-24 15:12:34 [main] INFO  com.orangehrm.pages.LoginPage - Clicking login button
+2026-06-24 15:12:35 [main] INFO  com.orangehrm.pages.DashboardPage - Logging out
+2026-06-24 15:12:38 [main] INFO  com.orangehrm.utils.DriverManager - Browser closed.
+2026-06-24 15:12:38 [main] INFO  com.orangehrm.utils.DriverManager - Initializing browser: chrome
+2026-06-24 15:12:38 [main] INFO  i.g.bonigarcia.wdm.WebDriverManager - Using chromedriver 149.0.7827.155 (resolved driver for Chrome 149)
+2026-06-24 15:12:38 [main] INFO  i.g.bonigarcia.wdm.WebDriverManager - Exporting webdriver.chrome.driver as C:\Users\Admin\.cache\selenium\chromedriver\win64\149.0.7827.155\chromedriver.exe
+2026-06-24 15:12:39 [main] INFO  com.orangehrm.utils.DriverManager - Browser launched successfully.
+2026-06-24 15:12:40 [main] INFO  com.orangehrm.pages.LoginPage - Entering username: Admin
+2026-06-24 15:13:20 [main] INFO  com.orangehrm.utils.ScreenshotUtils - Screenshot saved: D:\Automation\orangehrm-automation\reports\screenshots\testValidLogin_20260624_151320.png
+2026-06-24 15:13:20 [main] INFO  com.orangehrm.utils.DriverManager - Browser closed.
+2026-06-24 15:13:49 [main] INFO  com.orangehrm.utils.DriverManager - Initializing browser: chrome
+2026-06-24 15:13:50 [main] INFO  i.g.bonigarcia.wdm.WebDriverManager - Using chromedriver 149.0.7827.155 (resolved driver for Chrome 149)
+2026-06-24 15:13:50 [main] INFO  i.g.bonigarcia.wdm.WebDriverManager - Exporting webdriver.chrome.driver as C:\Users\Admin\.cache\selenium\chromedriver\win64\149.0.7827.155\chromedriver.exe
+2026-06-24 15:13:51 [main] INFO  com.orangehrm.utils.DriverManager - Browser launched successfully.
+2026-06-24 15:13:52 [main] INFO  com.orangehrm.pages.LoginPage - Entering username: 
+2026-06-24 15:13:55 [main] INFO  com.orangehrm.pages.LoginPage - Entering password
+2026-06-24 15:13:56 [main] INFO  com.orangehrm.utils.DriverManager - Browser closed.
+2026-06-24 15:13:56 [main] INFO  com.orangehrm.utils.DriverManager - Initializing browser: chrome
+2026-06-24 15:13:56 [main] INFO  i.g.bonigarcia.wdm.WebDriverManager - Using chromedriver 149.0.7827.155 (resolved driver for Chrome 149)
+2026-06-24 15:13:56 [main] INFO  i.g.bonigarcia.wdm.WebDriverManager - Exporting webdriver.chrome.driver as C:\Users\Admin\.cache\selenium\chromedriver\win64\149.0.7827.155\chromedriver.exe
+2026-06-24 15:13:57 [main] INFO  com.orangehrm.utils.DriverManager - Browser launched successfully.
+2026-06-24 15:14:02 [main] INFO  com.orangehrm.pages.LoginPage - Entering username: invalid_user
+2026-06-24 15:14:02 [main] INFO  com.orangehrm.pages.LoginPage - Entering password
+2026-06-24 15:14:05 [main] INFO  com.orangehrm.utils.DriverManager - Browser closed.
+2026-06-24 15:14:05 [main] INFO  com.orangehrm.utils.DriverManager - Initializing browser: chrome
+2026-06-24 15:14:05 [main] INFO  i.g.bonigarcia.wdm.WebDriverManager - Using chromedriver 149.0.7827.155 (resolved driver for Chrome 149)
+2026-06-24 15:14:05 [main] INFO  i.g.bonigarcia.wdm.WebDriverManager - Exporting webdriver.chrome.driver as C:\Users\Admin\.cache\selenium\chromedriver\win64\149.0.7827.155\chromedriver.exe
+2026-06-24 15:14:06 [main] INFO  com.orangehrm.utils.DriverManager - Browser launched successfully.
+2026-06-24 15:14:10 [main] INFO  com.orangehrm.utils.ScreenshotUtils - Screenshot saved: D:\Automation\orangehrm-automation\reports\screenshots\testLoginPageLogoIsDisplayed_20260624_151410.png
+2026-06-24 15:14:11 [main] INFO  com.orangehrm.utils.DriverManager - Browser closed.
+2026-06-24 15:14:11 [main] INFO  com.orangehrm.utils.DriverManager - Initializing browser: chrome
+2026-06-24 15:14:11 [main] INFO  i.g.bonigarcia.wdm.WebDriverManager - Using chromedriver 149.0.7827.155 (resolved driver for Chrome 149)
+2026-06-24 15:14:11 [main] INFO  i.g.bonigarcia.wdm.WebDriverManager - Exporting webdriver.chrome.driver as C:\Users\Admin\.cache\selenium\chromedriver\win64\149.0.7827.155\chromedriver.exe
+2026-06-24 15:14:12 [main] INFO  com.orangehrm.utils.DriverManager - Browser launched successfully.
+2026-06-24 15:14:19 [main] INFO  com.orangehrm.pages.LoginPage - Entering username: Admin
+2026-06-24 15:14:20 [main] INFO  com.orangehrm.pages.LoginPage - Entering password
+2026-06-24 15:14:20 [main] INFO  com.orangehrm.pages.LoginPage - Clicking login button
+2026-06-24 15:14:21 [main] INFO  com.orangehrm.pages.DashboardPage - Logging out
+2026-06-24 15:14:24 [main] INFO  com.orangehrm.utils.DriverManager - Browser closed.
+2026-06-24 15:14:24 [main] INFO  com.orangehrm.utils.DriverManager - Initializing browser: chrome
+2026-06-24 15:14:24 [main] INFO  i.g.bonigarcia.wdm.WebDriverManager - Using chromedriver 149.0.7827.155 (resolved driver for Chrome 149)
+2026-06-24 15:14:24 [main] INFO  i.g.bonigarcia.wdm.WebDriverManager - Exporting webdriver.chrome.driver as C:\Users\Admin\.cache\selenium\chromedriver\win64\149.0.7827.155\chromedriver.exe
+2026-06-24 15:14:25 [main] INFO  com.orangehrm.utils.DriverManager - Browser launched successfully.
+2026-06-24 15:14:31 [main] INFO  com.orangehrm.pages.LoginPage - Entering username: Admin
+2026-06-24 15:14:31 [main] INFO  com.orangehrm.pages.LoginPage - Entering password
+2026-06-24 15:14:31 [main] INFO  com.orangehrm.pages.LoginPage - Clicking login button
+2026-06-24 15:14:34 [main] INFO  com.orangehrm.utils.DriverManager - Browser closed.

@@ -1,0 +1,10 @@
+com\orangehrm\pages\BasePage.class
+com\orangehrm\utils\ExtentReportManager.class
+com\orangehrm\config\ConfigReader.class
+com\orangehrm\utils\DriverManager.class
+com\orangehrm\tests\BaseTest.class
+com\orangehrm\utils\ScreenshotUtils.class
+com\orangehrm\pages\DashboardPage.class
+com\orangehrm\pages\LoginPage.class
+com\orangehrm\utils\WaitUtils.class
+com\orangehrm\tests\LoginTest.class
